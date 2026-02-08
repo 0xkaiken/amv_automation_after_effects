@@ -1,0 +1,11 @@
+# Anime Clip Analyzer Requirements
+# Python 3.8+ recommended
+
+# Kimi API (OpenAI compatible)
+openai>=1.0.0
+
+# Video processing (optional but recommended)
+opencv-python>=4.8.0
+
+# For FFmpeg fallback (if opencv not available)
+# FFmpeg must be installed separately: https://ffmpeg.org/download.html

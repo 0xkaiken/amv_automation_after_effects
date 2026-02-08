@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.*
+*.key
+
+# Claude Code local config
+.claude/
+
+# After Effects
+*.aep
+*.aep Logs/
+Adobe After Effects Auto-Save/
+
+# Video files & clips (too large for git)
+CLEAN_CLIPS/
+TOXIC_CLIPS/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.webm
+*.m4v
+*.flv
+*.mpeg
+*.mpg
+
+# Data files (generated at runtime)
+ae_markers.json
+ae_instructions.json
+synced_clips_gemini.json
+synced_clips_v*.json
+clips_library.json
+*_clips.json
+*_markers.json
+*_instructions.json
+analiz deneme.json
+analiz deneme_markers.json
+
+# Organized anime clip folders
+akame ga kill/
+AOT/
+Attack On Titan V2/
+Black Clover*/
+Black Lagoon*/
+Bleach*/
+BleachFlowClips*/
+Bnha/
+Cowboy Bebop*/
+Danmachi*/
+DBS Broly/
+Demon Slayer*/
+DMC*/
+Dragon Ball Z*/
+Example of the flow vision/
+Fate*/
+Fire Force/
+flow clips*/
+Frieren*/
+HOTD*/
+HunterxHunter*/
+naruto/
+Naruto*/
+One Piece/
+one punch man*/
+Shenshi flow clips/
+SNK*/
+sword art online*/
+Tokyo ghoul/
+Vinland Saga/
+Akame Ga Kill*/
+
+# Fiverr ad project (separate project)
+fiver gig ad/
+fiver ad.aep*
+mitte ad.aep*
+
+# Temp files
+temp_frames/
+*.tmp
+
+# Node modules (if any)
+node_modules/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Portfolio doc (generated separately)
+AMV_Studio_Portfolio.docx
+
+# Misc media in root
+*.mp4
+*.mov
+*.avi
